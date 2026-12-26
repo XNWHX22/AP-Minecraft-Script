@@ -1,0 +1,31 @@
+
+{
+  "format_version": 2,
+  "header": {
+    "name": "AP SMP Event Announcer",
+    "description": "Automatic event announcements every 8 hours",
+    "uuid": "171c5064-f715-43d2-b671-a8b5759168f5",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 50]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "a5fb5534-2bb7-41fa-abd2-79dfd0a3c32a",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "4aafaf5e-2641-444d-b834-578d6f61e338",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.10.0"
+    }
+  ]
+}
